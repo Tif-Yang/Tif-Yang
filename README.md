@@ -1,7 +1,23 @@
-![Tif Yang — Code, notes, experiments](banner.svg)
+![Tif Yang · Code, notes, experiments](banner.svg)
 
 ### 你好，我是 Tif Yang 👋
 
-这里放我的编程练习和交互小实验。第一篇笔记聊聊二分查找，动手试试每次比较能排除多少个数。
+我把编程题做成可以玩的小实验。上面这段楼梯就是第一题。
 
-[个人网站 ↗](https://tif-yang.github.io/)　·　[二分查找实验 ↗](https://tif-yang.github.io/#lab)　·　[Leetcode 练习仓库 ↗](https://github.com/Tif-Yang/Leetcode)
+**七级楼梯，每次走一级或两级。你能用四步走到顶吗？**
+
+[走一次楼梯 ↗](https://tifyang2.github.io/#stairs)　·　[试试二分查找 ↗](https://tifyang2.github.io/#lab)　·　[看我的 Leetcode 练习仓库 ↗](https://github.com/TifYang2/Leetcode)
+
+<details>
+<summary>展开看我的走法</summary>
+
+`0 → 2 → 4 → 6 → 7`
+
+三次走两级，再走一级。把单独的那一级挪到其他位置，还能找到三条同样短的路线。
+
+*Wubba lubba dub dub!*
+</details>
+
+---
+
+[**tifyang2.github.io**](https://tifyang2.github.io/) · [网站源码](https://github.com/TifYang2/tifyang2.github.io)
